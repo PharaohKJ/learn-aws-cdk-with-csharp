@@ -1,6 +1,18 @@
 # CDK asset staging directory
 .cdk.staging
 cdk.out
+node_modules/
+cdk.context.json
+template.yaml
+*.stacktrace
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# macOS / editor artifacts
+.DS_Store
 
 # Created by https://www.gitignore.io/api/csharp
 

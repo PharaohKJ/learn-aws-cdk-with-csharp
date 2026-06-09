@@ -1,0 +1,16 @@
+{
+  "name": "learn-cdk-with-dotnet",
+  "version": "1.0.0",
+  "private": true,
+  "devDependencies": {
+    "aws-cdk": "2.1126.0"
+  },
+  "scripts": {
+    "cdk": "cdk",
+    "synth": "cdk synth",
+    "diff": "cdk diff",
+    "bootstrap": "cdk bootstrap",
+    "deploy": "cdk deploy",
+    "destroy": "cdk destroy"
+  }
+}

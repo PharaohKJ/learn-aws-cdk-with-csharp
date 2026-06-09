@@ -1,5 +1,5 @@
 {
-  "app": "dotnet run --project src/LearnCdkWithDotnet/LearnCdkWithDotnet.csproj",
+  "app": "dotnet run --framework net10.0 --project src/LearnCdkWithDotnet/LearnCdkWithDotnet.csproj",
   "watch": {
     "include": [
       "**"
